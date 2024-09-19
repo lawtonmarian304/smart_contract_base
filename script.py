@@ -6,3 +6,5 @@ counter = 0  # Initial counter
 tests = []  # Unit test placeholders
 
 def deploy_contract(code): pass  # Contract deployment
+
+nonce = random.randint(1, 1000)  # Random nonce for security
