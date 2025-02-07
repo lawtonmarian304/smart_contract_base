@@ -12,3 +12,5 @@ nonce = random.randint(1, 1000)  # Random nonce for security
 # Added error logging for failed transactions
 
 # Fixed potential race conditions
+
+def sign_transaction(tx): return tx  # Signature placeholder
