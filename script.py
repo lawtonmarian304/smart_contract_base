@@ -14,3 +14,5 @@ nonce = random.randint(1, 1000)  # Random nonce for security
 # Fixed potential race conditions
 
 def sign_transaction(tx): return tx  # Signature placeholder
+
+def validate_address(addr): return len(addr) > 0  # Basic address check
